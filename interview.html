@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="./output.css" rel="stylesheet">
+  <title>Document</title>
+</head>
+<body class="bg-slate-900 text-white">
+  <nav>
+    <p class="justify-center items-center flex font-bold bg-amber-800">Interview Material</p>
+     <div><img class="md:hidden" src="./assets/PhoneInterview.png"></div>
+     <div><img class="hidden md:block" src="./assets/desktopInterview.png"></div>
+
+  
+  </nav>
+     <!-- Links for Interview Material -->
+  <div class="flex flex-col flex-wrap justify-center items-center">
+    <button onclick="" id="javabtn" class=" ">
+        <a href="#JavaQuestion">
+          <div class="w-64 flex flex-col  items-center mb-12  border-white hover:border-2 rounded-xl p-2">
+          <img  class="rounded-3xl" src="./assets/java.png" alt="">
+          <p class="text-2xl font-bold text-white italic">Java</p>
+          <p class="text-xl font-medium text-gray-500 ">Most asked java Interview Questions</p>
+        </div>
+         </a>
+          </button>
+
+          <button id="sqlSection" onclick="" class="">
+            <a href="#sqlQuestion">
+              <div  class="w-64 flex flex-col items-center mb-12  border-white hover:border-2 rounded-xl p-2">
+                <img class="rounded-3xl" src="./assets/sql.jpg" alt="SQL Qustions">
+                          <p class="text-2xl font-bold text-white italic">SQL</p>
+          <p class="text-xl font-medium text-gray-500 ">Most asked Sql Interview Questions</p>
+
+
+              </div>
+            </a>
+
+          </button>
+  </div>
+ 
+  <!-- java Interview Link ends here -->
+  
+
+
+  <main>
+    <div id="JavaQuestion" class="m-5 p-5 hidden">
+      <h3 class="mb-3 font-bold">1. Why is Java a platform independent language?</h3>
+      <p class="ml-1.5">java language was developed so that it does not depend on any hardware or software because the compiler compiles the code and then converts it to platform-independent byte code which can be run on multiple systems.
+        <br>
+
+The only condition to run that byte code is for the machine to have a runtime environment (JRE) installed in it</p>
+
+<h3>2. Why is Java not a pure object oriented language?</h3>
+<p> java supports primitive data types - byte, boolean, char, short, int, float, long, and double and hence it is not a pure object oriented language.
+
+</p>
+<h3>3. Difference between Heap and Stack Memory in java. And how java utilizes this.</h3>
+<p>
+  Stack memory is the portion of memory that was assigned to every individual program. And it was fixed. On the other hand, Heap memory is the portion that was not allocated to the java program but it will be available for use by the java program when it is required, mostly during the runtime of the program.
+
+  <br>
+  <h4>java Utilizes this memory as - </h4>
+  <br>
+  When we write a java program then all the variables, methods, etc are stored in the stack memory.
+  <br>
+And when we create any object in the java program then that object was created in the heap memory. And it was referenced from the stack memory.
+</p>
+
+
+    </div>
+   
+   
+   
+
+  </main>
+
+  <script id="javaInter">
+
+    
+  let btn=document.getElementById('javabtn');
+  let questions=document.getElementById('JavaQuestion');
+  
+  btn.addEventListener('click',function(){
+    JavaQuestion.classList.toggle('hidden');
+  })
+
+
+
+  
+  </script>
+  
+  
+</body>
+</html>
